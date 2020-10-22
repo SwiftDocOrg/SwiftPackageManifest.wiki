@@ -16,6 +16,14 @@ public enum Requirement
 public typealias Range = (lowerBound: String, upperBound: String)
 ```
 
+## Initializers
+
+### `init(from:)`
+
+``` swift
+public init(from decoder: Decoder) throws
+```
+
 ## Enumeration Cases
 
 ### `revision`
@@ -42,12 +50,12 @@ A branch.
 case branch(: [String])
 ```
 
-## Initializers
+### `exact`
 
-### `init(from:)`
+An exact version
 
 ``` swift
-public init(from decoder: Decoder) throws
+case exact(: [String])
 ```
 
 ## Methods

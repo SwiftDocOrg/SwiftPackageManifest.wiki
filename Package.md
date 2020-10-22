@@ -10,9 +10,9 @@ Use `JSONDecoder` to decode a `Package` value
 from the output of running `swift package dump-package`
 in a directory containing a valid `Package.swift` manifest.
 
-> Important: This API is similar to but distinct from the Swift Package Manager's `PackageDescription` module (https://developer.apple.com/documentation/swift\_packages/package). It's intended to be a lightweight, portable alternative to the official library for the sole purpose of reading generated Swift package manifests in JSON format.
+> 
 
-> Warning: The format of `swift package dump-package` isn't versioned, and any changes to this format between Swift releases may cause decoding to fail.
+> 
 
 ## Inheritance
 
